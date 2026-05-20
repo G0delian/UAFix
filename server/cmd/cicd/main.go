@@ -1,15 +1,3 @@
-// sentinelx-cicd — CI/CD integration tool.
-//
-// Runs SentinelX analysis, emits GitHub Actions annotations, optionally
-// writes a SARIF file, and exits non-zero when findings exceed the
-// configured severity threshold.
-//
-// GitHub Actions usage:
-//
-//	- name: Security scan
-//	  run: sentinelx-cicd --sarif results.sarif --threshold HIGH
-//	- uses: github/codeql-action/upload-sarif@v3
-//	  with: { sarif_file: results.sarif }
 package main
 
 import (
