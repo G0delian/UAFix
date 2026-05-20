@@ -1,11 +1,3 @@
-// sentinelx-report — standalone report generator.
-// Reads SentinelX JSON output (file or stdin) and converts it to
-// html, markdown, or sarif.
-//
-// Example:
-//
-//	./SentinelX --json | sentinelx-report --format html -o report.html
-//	sentinelx-report --format sarif --input results.json -o results.sarif
 package main
 
 import (
